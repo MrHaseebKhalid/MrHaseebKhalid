@@ -1,4 +1,4 @@
-# Hi, I'm Haseeb Khalid 👋
+# This is Haseeb Khalid.
 
 > **Generalist builder. Shipping code, automations & growth to turn messy workflows into fast, simple systems.**
 
