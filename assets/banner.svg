@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Haseeb Khalid, AI orchestrator and builder</title>
+  <desc id="desc">I used to write the code. Now I direct the AI that does.</desc>
+  <defs>
+    <!-- Molten glow rising from the bottom edge, as on mrhaseebkhalid.com -->
+    <radialGradient id="dawn" cx="78%" cy="135%" r="75%">
+      <stop offset="0%" stop-color="#FF5E2B" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#FF8A3D" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ECECF0" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" fill="#0A0A0B"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <rect width="1280" height="320" fill="url(#dawn)"/>
+
+  <!-- Top label -->
+  <text x="72" y="74" fill="#85858D" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="3">MRHASEEBKHALID · AI ORCHESTRATOR · BUILDER</text>
+
+  <!-- Headline -->
+  <text x="72" y="150" fill="#F4F4F5" font-family="'Bricolage Grotesque', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700">I used to write the code.</text>
+  <text x="72" y="214" fill="#F4F4F5" font-family="'Bricolage Grotesque', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700">Now I direct the AI <tspan fill="#FF8A3D">that does.</tspan></text>
+
+  <!-- Ember rule and sub line -->
+  <rect x="72" y="244" width="64" height="4" rx="2" fill="#FF8A3D"/>
+  <text x="152" y="252" fill="#B4B4BB" font-family="'Instrument Sans', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Tech Lead at Automexa · CRMs, automations and AI systems for real businesses</text>
+
+  <!-- Status dot -->
+  <circle cx="1112" cy="68" r="6" fill="#6FE3A8"/>
+  <text x="1128" y="74" fill="#B4B4BB" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">shipping</text>
+</svg>
