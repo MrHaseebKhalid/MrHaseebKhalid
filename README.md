@@ -78,8 +78,8 @@ I started with Flutter, writing every line of every app myself. Now I **direct A
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrHaseebKhalid&show_icons=true&hide_border=true&bg_color=0A0A0B&title_color=FF8A3D&icon_color=FF8A3D&text_color=B4B4BB&ring_color=FF8A3D" alt="Haseeb's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrHaseebKhalid&layout=compact&hide_border=true&bg_color=0A0A0B&title_color=FF8A3D&text_color=B4B4BB" alt="Most used languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MrHaseebKhalid&show_icons=true&hide_border=true&bg_color=0A0A0B&title_color=FF8A3D&icon_color=FF8A3D&text_color=B4B4BB&ring_color=FF8A3D&hide_rank=true" alt="Haseeb's GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrHaseebKhalid&layout=compact&hide=cmake,c%2B%2B,c,swift,html&hide_border=true&bg_color=0A0A0B&title_color=FF8A3D&text_color=B4B4BB" alt="Most used languages" height="165" />
 </p>
 
 ---
