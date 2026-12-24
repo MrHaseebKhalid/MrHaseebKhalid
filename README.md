@@ -13,7 +13,7 @@
 
 ## Hi, I'm Haseeb 👋
 
-I'm a self-taught builder from Pakistan and the **Tech Lead at Automexa**, a UK B2B AI automation agency. I build CRMs, automations and AI systems for real businesses.
+I'm a self-taught builder from Pakistan. I build CRMs, automations and AI systems for real businesses.
 
 I started with Flutter, writing every line of every app myself. Now I **direct AI agents** to do the building: I set the brief, they write the code, and I check the work and decide what ships.
 
