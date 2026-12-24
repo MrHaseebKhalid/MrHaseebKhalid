@@ -25,7 +25,7 @@
 
   <!-- Ember rule and sub line -->
   <rect x="72" y="244" width="64" height="4" rx="2" fill="#FF8A3D"/>
-  <text x="152" y="252" fill="#B4B4BB" font-family="'Instrument Sans', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Tech Lead at Automexa · CRMs, automations and AI systems for real businesses</text>
+  <text x="152" y="252" fill="#B4B4BB" font-family="'Instrument Sans', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Self-taught builder · CRMs, automations and AI systems for real businesses</text>
 
   <!-- Status dot -->
   <circle cx="1112" cy="68" r="6" fill="#6FE3A8"/>
